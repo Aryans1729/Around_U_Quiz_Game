@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Realtime Quiz Demo</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Realtime Quiz Demo</h1>
+      <section>
+        <h2>1. Create Session</h2>
+        <button id="createSessionBtn">Create Session</button>
+        <p>Session ID: <span id="sessionId">-</span></p>
+      </section>
+
+      <section>
+        <h2>2. Join Session</h2>
+        <label>Session ID <input id="joinSessionId" /></label>
+        <label>Player ID <input id="playerId" /></label>
+        <label>Name <input id="playerName" /></label>
+        <label><input type="checkbox" id="isAdminCheckbox" /> Admin</label>
+        <button id="joinBtn">Join Session</button>
+      </section>
+
+      <section>
+        <h2>3. Admin Controls</h2>
+        <button id="startQuizBtn">Start Quiz</button>
+      </section>
+
+      <section>
+        <h2>Players</h2>
+        <ul id="playersList"></ul>
+      </section>
+
+      <section>
+        <h2>Question</h2>
+        <div id="questionContainer">
+          <p id="questionText">Waiting for quiz to start…</p>
+          <div id="options"></div>
+          <p id="timer">Timer: -</p>
+          <button id="submitAnswerBtn">Submit Answer</button>
+        </div>
+      </section>
+
+      <section>
+        <h2>Result</h2>
+        <pre id="result"></pre>
+      </section>
+
+      <section>
+        <h2>Log</h2>
+        <pre id="log"></pre>
+      </section>
+    </main>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/client.js" type="module"></script>
+  </body>
+</html>
+
